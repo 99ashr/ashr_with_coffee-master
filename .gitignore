@@ -7,3 +7,4 @@ Whatsapp_Python
 *.env
 .envvenv/
 __pycache__/
+venv/
